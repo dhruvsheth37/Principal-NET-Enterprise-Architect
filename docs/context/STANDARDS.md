@@ -54,6 +54,10 @@
 - State versions and dates for time-sensitive guidance.
 - Prefer primary sources and paraphrase rather than reproducing copyrighted text.
 - Distinguish verified facts, assumptions, recommendations, and future options.
+- Apply `docs/curriculum/MODULE_STANDARD.md` to new academy modules.
+- Treat page and diagram counts as capacity estimates, never completion evidence.
+- Give each architect interview answer context, alternatives, consequences,
+  evidence, and a revisit trigger.
 
 ## Responsible AI
 

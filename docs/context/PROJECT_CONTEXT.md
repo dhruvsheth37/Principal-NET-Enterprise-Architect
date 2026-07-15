@@ -48,6 +48,21 @@ application, infrastructure, API, shared, and test boundaries. Invoice creation
 and lifecycle invariants have unit coverage. Live SQL Server execution remains an
 explicit gate because the current environment has neither Docker nor `sqlcmd`.
 
+The academy module catalog, reusable templates, architect interview contract,
+and validation standard are now defined. Module status remains planned until its
+content independently passes those gates. The latest-stable landscape records
+.NET 10.0.10/SDK 10.0.302, SQL Server 2025, and OpenAPI 3.2 while preserving the
+existing executable compatibility contracts until migration evidence approves
+their change.
+
+## Known validation limitations
+
+- The available local SDK is 10.0.100 rather than the latest verified 10.0.302.
+- The Release build succeeds but reports a pre-existing Roslyn analyzer
+  `MissingMethodException`; align the SDK/analyzer versions before claiming a
+  warning-free build.
+- SQL Server integration coverage remains skipped until an approved runtime is available.
+
 ## Next milestone
 
 Complete the SQL Server 2022 execution gate, then implement persistence mapping,
@@ -63,6 +78,16 @@ tests. See `CURRENT_SPRINT.md` and `BACKLOG.md` for actionable work.
 5. Keep this file as the canonical handoff; update it whenever project direction
    or phase status changes.
 6. Apply ADR 0006 and the technology-evolution matrix to every technology chapter.
+7. Apply ADR 0007 and the module quality standard before publishing new modules.
+
+## Curriculum publication contract
+
+The academy has sixteen planned technology and architecture modules documented
+in `docs/curriculum/MODULE_CATALOG.md`. They are published one at a time. Each
+must pass `docs/curriculum/MODULE_STANDARD.md`, including a dated version
+contract, contextual practices, worked anti-patterns, reviewable diagrams,
+executable evidence, and architect-level interview preparation. Planned status
+does not imply completed content.
 
 ## Session restart prompt
 

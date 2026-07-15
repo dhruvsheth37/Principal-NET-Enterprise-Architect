@@ -9,6 +9,7 @@ changes, create a new ADR that supersedes the previous record.
 | [0002](../adr/0002-start-with-a-modular-monolith.md) | Accepted | Start the reference platform as a modular monolith |
 | [0003](../adr/0003-use-a-database-first-design-contract.md) | Accepted | Design the SQL Server contract before persistence mapping |
 | [0006](../adr/0006-platform-technology-baseline.md) | Accepted | Expand the project-wide .NET 10 ecosystem baseline and evolution policy |
+| [0007](../adr/0007-standardize-academy-module-quality.md) | Accepted | Require an evidence-driven structure and validation gate for every academy module |
 
 ## ADR template
 

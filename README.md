@@ -33,6 +33,8 @@ Management Platform that evolves with the curriculum.
    across sessions.
 5. Check the [Current Sprint](docs/context/CURRENT_SPRINT.md) before contributing.
 6. Review the [Platform Technology Baseline](docs/curriculum/TECHNOLOGY_BASELINE.md).
+7. Explore the [Module Catalog](docs/curriculum/MODULE_CATALOG.md) and
+   [Module Standard](docs/curriculum/MODULE_STANDARD.md).
 
 ## Learning model
 
@@ -79,6 +81,7 @@ The academy builds an Enterprise Multi-Tenant Invoice Management Platform with:
 
 ```text
 academy/                  Learning volumes and chapters
+  _templates/             Required module and interview content prompts
 docs/
   adr/                    Architecture Decision Records
   context/                Canonical project handoff and planning documents

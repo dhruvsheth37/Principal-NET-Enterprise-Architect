@@ -19,7 +19,9 @@ Thank you for helping build the Principal .NET Enterprise Architect academy.
 
 ## Learning-content contract
 
-Each chapter or module must state:
+Every module must satisfy the
+[Academy Module Standard](docs/curriculum/MODULE_STANDARD.md). Each chapter or
+module must state:
 
 - the problem and why it matters;
 - prerequisites and learning outcomes;
@@ -30,6 +32,10 @@ Each chapter or module must state:
 
 Claims about rapidly changing technologies should link to primary documentation
 and identify the version being discussed.
+
+Use the templates under `academy/_templates` for module openings and interview
+questions. Templates are prompts for complete reasoning, not forms whose empty
+headings count as content.
 
 ## Definition of done
 

@@ -31,6 +31,13 @@
 - Add Azure deployment, managed identity, Key Vault, OpenTelemetry, and SLOs.
 - Validate performance, security, resilience, backup, restore, and incident paths.
 
+## Academy module publication
+
+- Validate and publish modules sequentially using the academy module standard.
+- Start Module 01 only after its outline maps outcomes to sources, examples,
+  diagrams, labs, assessments, and interview evidence.
+- Record validation results and known limitations before each module is merged.
+
 ## Decision queue
 
 - Authentication provider and user-to-tenant membership model.

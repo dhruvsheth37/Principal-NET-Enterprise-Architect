@@ -61,6 +61,11 @@ the current academy standard, future scenarios, migration triggers, compatibilit
 risks, and rollback considerations. Future direction is evaluated rather than
 presented as guaranteed product behavior.
 
+Every module follows the [Academy Module Standard](curriculum/MODULE_STANDARD.md),
+including contextual best practices, worked anti-patterns, progressive examples,
+purposeful diagrams, labs, validation evidence, and architect-level interview
+preparation. Page count is capacity guidance rather than evidence of learning.
+
 ## Governance
 
 - The roadmap defines sequence; phase documents define exit gates.

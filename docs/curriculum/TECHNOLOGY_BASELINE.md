@@ -2,12 +2,38 @@
 
 Verified against official Microsoft documentation on 2026-07-15.
 
+## Latest stable landscape
+
+“Latest stable” and “academy implementation baseline” are deliberately separate.
+The first keeps the curriculum current; the second keeps executable examples
+reproducible and changes only through compatibility evidence and an ADR.
+
+| Technology | Latest stable verified on 2026-07-15 | Academy implementation position |
+| --- | --- | --- |
+| .NET | .NET 10.0.10 runtime and 10.0.302 SDK, active LTS through 2028-11-14 | Target `net10.0`; update the pinned SDK after build and test validation |
+| C# | C# 14 | Current implementation language |
+| ASP.NET Core | ASP.NET Core 10 on .NET 10 | Current implementation framework |
+| EF Core | EF Core 10 LTS | Current implementation baseline when persistence is introduced |
+| SQL Server | SQL Server 2025 (17.x) GA | Teach current capabilities; preserve the existing SQL Server 2022 reference-platform contract until a migration ADR and execution evidence approve a change |
+| OpenAPI | OpenAPI Specification 3.2.0 | Teach the current specification; keep generated contracts at the version actually supported and validated by the selected ASP.NET tooling |
+| SQL development tooling | SSMS on Windows or VS Code with the MSSQL extension cross-platform | Azure Data Studio is excluded because it retired on 2026-02-28 |
+
+Primary verification sources:
+
+- [.NET 10 release metadata](https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json)
+- [C# 14 language changes](https://learn.microsoft.com/dotnet/csharp/whats-new/csharp-14)
+- [ASP.NET Core 10 release notes](https://learn.microsoft.com/aspnet/core/release-notes/aspnetcore-10.0)
+- [EF Core 10 release notes](https://learn.microsoft.com/ef/core/what-is-new/ef-core-10.0/whatsnew)
+- [SQL Server 2025 release notes](https://learn.microsoft.com/sql/sql-server/sql-server-2025-release-notes?view=sql-server-ver17)
+- [OpenAPI Specification 3.2.0](https://spec.openapis.org/oas/latest.html)
+- [Azure Data Studio retirement guidance](https://learn.microsoft.com/sql/tools/whats-happening-azure-data-studio?view=sql-server-ver17)
+
 ## Current standard
 
 | Component | Academy baseline | Adoption rule |
 | --- | --- | --- |
 | Runtime and language | .NET 10 LTS, C# 14 | Stay on supported .NET 10 servicing releases |
-| Web and data | ASP.NET Core 10, EF Core 10, OpenAPI 3.1 | Pin packages and test upgrades |
+| Web and data | ASP.NET Core 10, EF Core 10, OpenAPI 3.1 implementation compatibility | Teach OpenAPI 3.2 and pin packages; change generated-contract versions only after tooling validation |
 | Database | SQL Server 2022 | Preserve compatibility unless a module is labelled otherwise |
 | Identity | OAuth 2.1 and OpenID Connect concepts | Select a provider only from requirements |
 | Observability | OpenTelemetry | Vendor-neutral instrumentation first |
