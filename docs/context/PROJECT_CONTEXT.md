@@ -55,6 +55,12 @@ content independently passes those gates. The latest-stable landscape records
 existing executable compatibility contracts until migration evidence approves
 their change.
 
+Module 01, Modern C# and .NET, is review ready on its academy branch. It contains
+source-backed chapters, executable anti-pattern/improved/production examples,
+six reviewed diagrams, six labs, mapped assessment, and a complete architect
+interview pack. Its validation record reports a warning-free Release build,
+eleven passing tests, and the existing skipped SQL Server environment gate.
+
 ## Known validation limitations
 
 - The available local SDK is 10.0.100 rather than the latest verified 10.0.302.

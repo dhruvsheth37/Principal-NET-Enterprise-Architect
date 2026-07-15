@@ -15,7 +15,7 @@ reviewable decisions, and durable engineering context.
 
 | Module | Phase | Primary outcome | Reference-platform evidence | Status |
 | --- | --- | --- | --- | --- |
-| 01. Modern C# and .NET | 1 | Select language and runtime capabilities from allocation, correctness, compatibility, and maintenance evidence | Domain types, concurrency examples, performance evidence | Planned |
+| 01. Modern C# and .NET | 1 | Select language and runtime capabilities from allocation, correctness, compatibility, and maintenance evidence | Domain types, concurrency examples, performance evidence | Review ready |
 | 02. ASP.NET Core and HTTP APIs | 2 | Design secure, evolvable HTTP contracts and delivery boundaries | Invoice endpoints, Problem Details, ETags, idempotency | Planned |
 | 03. EF Core and persistence | 1–2 | Map domain and relational models without hiding query or transaction behavior | Persistence mappings, concurrency, query diagnostics | Planned |
 | 04. SQL Server engineering | 1–3 | Design, diagnose, secure, and evolve transactional data contracts | Tenant constraints, indexes, Query Store, migration evidence | Planned |
