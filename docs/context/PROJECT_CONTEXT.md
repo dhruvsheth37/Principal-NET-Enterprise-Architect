@@ -6,7 +6,7 @@ Last updated: 2026-07-15
 
 - Repository: `Principal-NET-Enterprise-Architect`
 - Mission: build a rigorous, AI-native .NET enterprise architecture academy.
-- Current phase: Phase 0 — Knowledge Foundation.
+- Current phase: Phase 1 — Domain and Database Foundation.
 - Reference platform: Enterprise Multi-Tenant Invoice Management Platform.
 - Primary audience: senior engineers through heads of engineering.
 
@@ -41,16 +41,17 @@ quality evidence.
 
 ## Current state
 
-Phase 0 has been restarted from the shared planning conversation. The repository
-now contains the academy charter, governance and context documents, initial ADRs,
-curriculum gates, and Volume 0 foundation content. No application solution or
-database implementation has been created yet.
+Phase 0 is merged. Phase 1 defines the invoice requirements and database contract,
+contains ordered SQL Server scripts, and adds a .NET 10 solution with domain,
+application, infrastructure, API, shared, and test boundaries. Invoice creation
+and lifecycle invariants have unit coverage. Live SQL Server execution remains an
+explicit gate because the current environment has neither Docker nor `sqlcmd`.
 
 ## Next milestone
 
-Phase 1 begins with requirements and assumptions for the Invoice Management
-Platform, followed by a database-first model and versioned SQL Server scripts.
-See `CURRENT_SPRINT.md` and `BACKLOG.md` for actionable work.
+Complete the SQL Server 2022 execution gate, then implement persistence mapping,
+tenant resolution, and the first create-invoice HTTP contract with integration
+tests. See `CURRENT_SPRINT.md` and `BACKLOG.md` for actionable work.
 
 ## Durable decisions
 

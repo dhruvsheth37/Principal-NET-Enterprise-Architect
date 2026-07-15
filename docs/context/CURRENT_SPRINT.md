@@ -1,29 +1,27 @@
 # Current Sprint
 
-## Sprint 0 — Knowledge Foundation
+## Sprint 1 — Domain and Database Foundation
 
-Status: implementation complete; awaiting branch review and merge.
+Status: implementation complete with a documented SQL Server execution gate.
 
 ## Goal
 
-Restart the academy from Phase 0 and establish a coherent, durable knowledge-base
-foundation before application implementation begins.
+Define the invoice domain and database contract, create ordered SQL Server
+scripts, and establish the .NET 10 solution with its first tested domain slice.
 
 ## Completed
 
-- Standardized the repository on .NET 10 and C# 14.
-- Created the academy charter and contribution contract.
-- Created canonical context, roadmap, architecture, standards, backlog, and
-  release documents.
-- Recorded initial ADRs.
-- Created the Phase 0 definition and Volume 0 chapters.
-- Added repository hygiene and licensing files.
+- Documented requirements, assumptions, invariants, and quality attributes.
+- Created a conceptual ERD and ordered, idempotent SQL Server scripts.
+- Scaffolded the .NET 10 modular-monolith solution boundaries.
+- Implemented invoice creation and lifecycle domain rules.
+- Added domain unit tests and a dependency-boundary architecture test.
 
 ## Remaining
 
-- Review and merge `phase/0-knowledge-foundation`.
-- Confirm the Phase 1 requirements workshop scope.
-- Create Phase 1 branch only after Phase 0 is merged.
+- Execute all database scripts against SQL Server 2022.
+- Implement Testcontainers integration coverage when Docker is available.
+- Review and merge `phase/1-domain-database-foundation`.
 
 ## Risks
 
@@ -35,5 +33,5 @@ foundation before application implementation begins.
 
 ## Next sprint candidate
 
-Sprint 1: invoice-domain requirements, assumptions, non-functional requirements,
-and database-first conceptual model.
+Sprint 2: persistence mapping, create-invoice API contract, tenant resolution,
+Problem Details, and SQL Server integration tests.

@@ -81,15 +81,16 @@ docs/
 README.md                  Repository entry point
 ```
 
-Application source, database scripts, test projects, infrastructure, and CI/CD
-will be introduced by later phases only when their prerequisites are explicit.
+Phase 1 introduces the domain/application skeleton and reviewed database scripts.
+Persistence, full API behavior, production infrastructure, and CI/CD arrive only
+when their phase prerequisites and executable tests are explicit.
 
 ## Current status
 
-Phase 0 has established the academy charter, canonical context, roadmap,
-architecture and engineering standards, and the initial Volume 0 chapters. See
-the [Phase 0 completion checklist](docs/curriculum/PHASE_0.md#completion-checklist)
-for the source of truth.
+Phase 0 is merged. Phase 1 has established requirements, the database-first
+contract, and the first tested .NET 10 domain slice. See the
+[Phase 1 exit criteria](docs/curriculum/PHASE_1.md#exit-criteria); live SQL Server
+execution remains open until an approved runtime is available.
 
 ## Core principles
 
