@@ -56,6 +56,11 @@ failure-mode discussion, an assignment, and acceptance criteria. Primary sources
 are preferred for version-sensitive claims. Examples target the versions declared
 in the project context.
 
+Every technology chapter includes an evolution matrix covering legacy context,
+the current academy standard, future scenarios, migration triggers, compatibility
+risks, and rollback considerations. Future direction is evaluated rather than
+presented as guaranteed product behavior.
+
 ## Governance
 
 - The roadmap defines sequence; phase documents define exit gates.

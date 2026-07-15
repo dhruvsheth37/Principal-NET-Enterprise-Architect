@@ -13,10 +13,11 @@ Last updated: 2026-07-15
 ## Technology baseline
 
 - .NET 10 and C# 14
-- ASP.NET Core and Entity Framework Core aligned with .NET 10
+- ASP.NET Core 10, Entity Framework Core 10, and OpenAPI 3.1
 - SQL Server 2022
 - Azure
 - .NET Aspire and OpenTelemetry
+- xUnit v3 with VSTest compatibility during the Microsoft.Testing.Platform migration
 - Microsoft.Extensions.AI, Semantic Kernel, and Model Context Protocol when an
   explicit use case justifies them
 
@@ -61,6 +62,7 @@ tests. See `CURRENT_SPRINT.md` and `BACKLOG.md` for actionable work.
 4. Treat AI output as untrusted until a human validates it.
 5. Keep this file as the canonical handoff; update it whenever project direction
    or phase status changes.
+6. Apply ADR 0006 and the technology-evolution matrix to every technology chapter.
 
 ## Session restart prompt
 

@@ -3,11 +3,16 @@
 > An AI-native enterprise engineering academy for senior engineers, architects,
 > principal engineers, and engineering leaders.
 
-[![.NET](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10%20LTS-512BD4)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-14-239120)](https://learn.microsoft.com/dotnet/csharp/)
+[![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-10-512BD4)](https://learn.microsoft.com/aspnet/core/)
+[![EF Core](https://img.shields.io/badge/EF%20Core-10-512BD4)](https://learn.microsoft.com/ef/core/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC2927)](https://www.microsoft.com/sql-server)
 [![Azure](https://img.shields.io/badge/Azure-Cloud-0078D4)](https://azure.microsoft.com/)
-[![Phase](https://img.shields.io/badge/Phase-0%20Foundation-0A7EA4)](docs/curriculum/PHASE_0.md)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-Enabled-425CC7)](https://opentelemetry.io/)
+[![AI Native](https://img.shields.io/badge/AI-Native-7B2CBF)](docs/curriculum/TECHNOLOGY_BASELINE.md#ai-native-engineering)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Planned-2088FF)](docs/context/ROADMAP.md)
+[![License](https://img.shields.io/badge/License-MIT-2EA44F)](LICENSE)
 
 ## Vision
 
@@ -27,6 +32,7 @@ Management Platform that evolves with the curriculum.
 4. Use the [Project Context](docs/context/PROJECT_CONTEXT.md) to continue work
    across sessions.
 5. Check the [Current Sprint](docs/context/CURRENT_SPRINT.md) before contributing.
+6. Review the [Platform Technology Baseline](docs/curriculum/TECHNOLOGY_BASELINE.md).
 
 ## Learning model
 
@@ -91,6 +97,43 @@ Phase 0 is merged. Phase 1 has established requirements, the database-first
 contract, and the first tested .NET 10 domain slice. See the
 [Phase 1 exit criteria](docs/curriculum/PHASE_1.md#exit-criteria); live SQL Server
 execution remains open until an approved runtime is available.
+
+## Development environment
+
+The command line is the portable baseline. Visual Studio is optional because the
+repository must also work on macOS and Linux.
+
+| Tool | Standard |
+| --- | --- |
+| Visual Studio | Visual Studio 2026, current supported servicing release (Windows) |
+| .NET SDK | Latest supported .NET 10 servicing release |
+| C# | 14 |
+| ASP.NET Core | 10 |
+| Entity Framework Core | 10 |
+| SQL Server | 2022 Developer Edition |
+| SQL tooling | SSMS 22 on Windows or VS Code with the MSSQL extension cross-platform |
+| Docker Desktop or engine | Current supported release |
+| Git, GitHub CLI, Azure CLI | Current supported release |
+| API client | Postman or an equivalent standards-compliant client |
+
+Azure Data Studio is intentionally excluded because Microsoft retired it on
+February 28, 2026. Do not use “latest” as an unbounded production dependency;
+pin CI images, SDK feature bands, packages, and infrastructure providers.
+
+## Repository setup
+
+```bash
+dotnet --info
+dotnet workload restore
+dotnet restore
+dotnet format --verify-no-changes
+dotnet build --configuration Release --no-restore
+dotnet test --configuration Release --no-build
+dotnet test --configuration Release --collect:"XPlat Code Coverage"
+```
+
+The current environment also needs an approved SQL Server 2022 runtime before
+the database integration gate can run.
 
 ## Core principles
 

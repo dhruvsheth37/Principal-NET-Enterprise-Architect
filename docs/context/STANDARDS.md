@@ -3,9 +3,14 @@
 ## Technology
 
 - Target .NET 10 and C# 14 unless a module explicitly compares versions.
+- Target ASP.NET Core 10, EF Core 10, and OpenAPI 3.1 for current examples.
 - Use SQL Server 2022 as the reference relational database.
+- Use xUnit v3 and Microsoft.Testing.Platform for new test infrastructure after
+  the repository migration is validated; do not silently mix runner models.
 - Prefer supported platform capabilities before adding third-party abstractions.
 - Pin dependencies and document why each non-trivial dependency exists.
+- Every technology chapter includes a legacy/current/future evolution matrix and
+  an upgrade or migration decision exercise.
 
 ## Design
 

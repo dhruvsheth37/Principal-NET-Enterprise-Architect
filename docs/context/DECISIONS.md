@@ -8,6 +8,7 @@ changes, create a new ADR that supersedes the previous record.
 | [0001](../adr/0001-use-dotnet-10-and-csharp-14.md) | Accepted | Use .NET 10 and C# 14 as the teaching baseline |
 | [0002](../adr/0002-start-with-a-modular-monolith.md) | Accepted | Start the reference platform as a modular monolith |
 | [0003](../adr/0003-use-a-database-first-design-contract.md) | Accepted | Design the SQL Server contract before persistence mapping |
+| [0006](../adr/0006-platform-technology-baseline.md) | Accepted | Expand the project-wide .NET 10 ecosystem baseline and evolution policy |
 
 ## ADR template
 
