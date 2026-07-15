@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+artifacts/
+TestResults/
+coverage/
+*.user
+*.suo
+
+# IDEs
+.idea/
+.vscode/
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets.json
+
+# Generated documentation
+site/

@@ -1,294 +1,112 @@
-# Principal-NET-Enterprise-Architect
+# Principal .NET Enterprise Architect
+
+> An AI-native enterprise engineering academy for senior engineers, architects,
+> principal engineers, and engineering leaders.
+
+[![.NET](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/C%23-14-239120)](https://learn.microsoft.com/dotnet/csharp/)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC2927)](https://www.microsoft.com/sql-server)
+[![Azure](https://img.shields.io/badge/Azure-Cloud-0078D4)](https://azure.microsoft.com/)
+[![Phase](https://img.shields.io/badge/Phase-0%20Foundation-0A7EA4)](docs/curriculum/PHASE_0.md)
+
+## Vision
 
-# 🚀 Principal .NET Enterprise Architect
+Build a comprehensive, open knowledge base for designing, delivering, and
+operating production-grade enterprise systems with modern .NET, SQL Server,
+Azure, and responsible AI.
 
-> **An AI-Native Enterprise Engineering Academy for Senior Engineers, Architects, Principal Engineers, and Engineering Leaders.**
+This is not a collection of isolated tutorials. Every topic connects engineering
+judgment to a durable reference implementation: a multi-tenant Invoice
+Management Platform that evolves with the curriculum.
 
-[![.NET](https://img.shields.io/badge/.NET-8-blueviolet)]()
-[![Azure](https://img.shields.io/badge/Azure-Cloud-blue)]()
-[![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-red)]()
-[![License](https://img.shields.io/badge/License-MIT-green)]()
+## Start here
 
----
+1. Read the [Academy Charter](docs/ACADEMY_CHARTER.md).
+2. Review the [Phase 0 plan](docs/curriculum/PHASE_0.md).
+3. Begin [Volume 0: The Principal Engineer's Operating System](academy/volume-0/README.md).
+4. Use the [Project Context](docs/context/PROJECT_CONTEXT.md) to continue work
+   across sessions.
+5. Check the [Current Sprint](docs/context/CURRENT_SPRINT.md) before contributing.
 
-# Vision
+## Learning model
 
-Build one of the most comprehensive open-source learning platforms for enterprise software engineering using modern .NET, SQL Server, Azure, AI, and architecture best practices.
+Every meaningful feature follows the same evidence-driven lifecycle:
 
-Unlike traditional tutorials, this repository teaches **how enterprise software is actually designed, built, reviewed, deployed, secured, and operated**.
+```text
+Business problem -> Requirements -> Architecture -> Design -> Implementation
+-> Unit tests -> Integration tests -> Architecture tests -> Performance review
+-> Security review -> Deployment -> Observability -> Retrospective
+```
 
----
+Learners must be able to explain why a design exists, when it should be used,
+when it should not be used, its trade-offs, and how evidence validates it.
 
-# Mission
+## Academy progression
 
-Help experienced software engineers grow into:
+| Phase | Focus | Outcome |
+| --- | --- | --- |
+| 0 | Foundations and operating model | A governed, navigable knowledge base |
+| 1 | Modern C#, SQL Server, ASP.NET Core, EF Core | Strong implementation fundamentals |
+| 2 | Clean code, testing, DevOps | Repeatable engineering quality |
+| 3 | Architecture, Azure, security, performance, observability | Production-ready systems |
+| 4 | System design, AI-native engineering, platform engineering | Organization-scale technical leverage |
+| 5 | Principal engineering and leadership | Strategy, governance, and influence |
 
-- Senior Software Engineer
-- Staff Engineer
-- Principal Engineer
-- Software Architect
-- Enterprise Architect
-- Engineering Manager
-- Head of Engineering
-- CTO
+The complete sequence and release gates live in the
+[Roadmap](docs/context/ROADMAP.md).
 
-through practical implementation of production-ready enterprise software.
+## Reference platform
 
----
+The academy builds an Enterprise Multi-Tenant Invoice Management Platform with:
 
-# What Makes This Repository Different?
+- a modular monolith that is CQRS-ready and organized by vertical slices;
+- SQL Server 2022 with explicit constraints, indexing, tenant isolation, and
+  read/write evolution paths;
+- ASP.NET Core and Entity Framework Core on .NET 10;
+- optimistic concurrency through ETags and SQL Server `rowversion`;
+- unit, integration, architecture, contract, performance, and security testing;
+- Docker, CI/CD, Azure, OpenTelemetry, and operational readiness;
+- responsible AI integration with Microsoft.Extensions.AI, Semantic Kernel,
+  and Model Context Protocol where the use case warrants them.
 
-This is **not** another CRUD application.
+## Repository map
 
-Every concept is taught through the lens of enterprise engineering.
+```text
+academy/                  Learning volumes and chapters
+docs/
+  adr/                    Architecture Decision Records
+  context/                Canonical project handoff and planning documents
+  curriculum/             Phase definitions and completion gates
+  ACADEMY_CHARTER.md       Mission, audience, and governance
+README.md                  Repository entry point
+```
 
-Every topic answers:
+Application source, database scripts, test projects, infrastructure, and CI/CD
+will be introduced by later phases only when their prerequisites are explicit.
 
-- Why does this exist?
-- When should it be used?
-- When should it NOT be used?
-- What are the trade-offs?
-- How would Microsoft, Amazon, Stripe, or Google approach this?
-- How should AI assist without replacing engineering judgment?
+## Current status
 
----
+Phase 0 has established the academy charter, canonical context, roadmap,
+architecture and engineering standards, and the initial Volume 0 chapters. See
+the [Phase 0 completion checklist](docs/curriculum/PHASE_0.md#completion-checklist)
+for the source of truth.
 
-# Learning Philosophy
+## Core principles
 
-Every feature follows the same lifecycle.
+- Prefer clarity before abstraction and evidence before opinion.
+- Keep business rules independent from frameworks and delivery mechanisms.
+- Treat security, tenancy, observability, accessibility, and operability as
+  design concerns, not release-time additions.
+- Use AI to accelerate reasoning and execution, never to replace validation or
+  accountability.
+- Record material decisions as ADRs and revisit them when assumptions change.
 
-Business Problem
+## Contributing
 
-↓
+Start with [CONTRIBUTING.md](CONTRIBUTING.md). All contributions must preserve
+the academy's learning contract, link to the relevant phase or backlog item, and
+update canonical context when they change project direction.
 
-Requirements
+## License
 
-↓
-
-Architecture
-
-↓
-
-Design
-
-↓
-
-Implementation
-
-↓
-
-Unit Testing
-
-↓
-
-Integration Testing
-
-↓
-
-Architecture Testing
-
-↓
-
-Performance Benchmark
-
-↓
-
-Security Review
-
-↓
-
-Code Review
-
-↓
-
-Architecture Review
-
-↓
-
-Deployment
-
-↓
-
-Monitoring
-
-↓
-
-Retrospective
-
----
-
-# Academy Structure
-
-## Level 0
-
-Enterprise Engineering Foundations
-
----
-
-## Level 1
-
-Modern C#
-
-SQL Server
-
-ASP.NET Core
-
-Entity Framework Core
-
----
-
-## Level 2
-
-Clean Code
-
-Software Engineering
-
-Testing
-
-DevOps
-
----
-
-## Level 3
-
-Enterprise Architecture
-
-Distributed Systems
-
-Azure
-
-Security
-
-Performance
-
-Observability
-
----
-
-## Level 4
-
-System Design
-
-AI Native Engineering
-
-Platform Engineering
-
-Architecture Governance
-
----
-
-## Level 5
-
-Engineering Leadership
-
-Principal Engineer
-
-Head of Engineering
-
-Technical Strategy
-
----
-
-# Enterprise Reference Platform
-
-Throughout the academy we build one evolving production-grade application.
-
-## Enterprise Multi-Tenant Invoice Management Platform
-
-Features include:
-
-- Multi-tenancy
-- SQL Server (OLTP + OLAP)
-- Read/Write database separation
-- Worker Service ETL
-- REST APIs
-- Entity Framework Core
-- CQRS-ready architecture
-- Domain Events
-- Future Outbox support
-- Azure deployment
-- OpenTelemetry
-- CI/CD
-- Threat Modeling
-- ADRs
-- Architecture Review Board
-- Comprehensive testing
-
----
-
-# Engineering Standards
-
-Every implementation follows:
-
-- .NET 8 LTS
-- SQL Server 2022
-- ASP.NET Core
-- Azure
-- SOLID
-- DRY
-- KISS
-- YAGNI
-- Result Pattern
-- FluentValidation
-- Specification Pattern
-- Guard Clauses
-- XML Documentation
-- Async/Await
-- CancellationToken
-- Structured Logging
-- RFC 7807 ProblemDetails
-- ETag + RowVersion
-- API Versioning
-- OpenTelemetry
-
----
-
-# AI-Native Engineering
-
-This repository embraces AI responsibly.
-
-Every module teaches:
-
-- AI-assisted architecture
-- AI-assisted coding
-- AI-assisted testing
-- AI-assisted documentation
-- AI-assisted reviews
-- AI governance
-- Human validation
-
----
-
-# Repository Roadmap
-
-- ✅ Academy Foundation
-- ⏳ Volume 0 – Enterprise Engineering Foundations
-- ⏳ Volume 1 – Modern C#
-- ⏳ Volume 2 – SQL Server
-- ⏳ Volume 3 – ASP.NET Core
-- ⏳ Volume 4 – Entity Framework Core
-- ⏳ Volume 5 – Clean Code
-- ⏳ Volume 6 – Enterprise Architecture
-- ⏳ Volume 7 – Distributed Systems
-- ⏳ Volume 8 – Azure
-- ⏳ Volume 9 – Security
-- ⏳ Volume 10 – Testing
-- ⏳ Volume 11 – DevOps
-- ⏳ Volume 12 – Observability
-- ⏳ Volume 13 – System Design
-- ⏳ Volume 14 – AI-Native Engineering
-- ⏳ Volume 15 – Engineering Leadership
-
----
-
-# Contributing
-
-Contributions are welcome.
-
-All contributions should follow the repository engineering standards, architecture principles, and documentation guidelines.
-
----
-
-# License
-
-MIT License
+This project is licensed under the [MIT License](LICENSE).
